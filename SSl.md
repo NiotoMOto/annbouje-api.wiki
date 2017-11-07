@@ -8,7 +8,7 @@ Ajouter les certificats ssl au serveur api
 
 #### Execution
 Une conf coté ngnix pour le ssl était déja présente sur un autre domaine: 
-``
+```
 listen 443 ssl;
 
 
@@ -28,4 +28,4 @@ listen 443 ssl;
  ssl_trusted_certificate   /etc/letsencrypt/live/annbouje.guillemoto.io/fullchain.pem;
  resolver_timeout          5s;
  add_header Strict-Transport-Security "max-age=15552000; preload";
-``
+```
