@@ -2,7 +2,8 @@
 Serveurs node sous express derrière ngninx
 Une api et un site front, le site front doit faire des requêtes coté client et serveur a l'api.
 Coté serveur si l'appel ce fait en https il faut que l'api ai les certificats ssl.
-
+#### Ressources 
+https://medium.com/@yash.kulshrestha/using-lets-encrypt-with-express-e069c7abe625
 #### BUT
 Ajouter les certificats ssl au serveur api
 
