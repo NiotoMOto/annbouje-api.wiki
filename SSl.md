@@ -65,3 +65,4 @@ Ce placer a la racine du projet.
 ```
 certbot certonly --webroot -w ./static -d api.annbouje.guillemoto.io
 ```
+La sortie de la commande indique ou sont mis les fichier pem, il faut donc adapter la conf ngninx en conséquence. 
